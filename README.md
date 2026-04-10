@@ -6,8 +6,8 @@ Esta plantilla es para usar con varios paneles, principalmente usando un pandel 
 
 ### Packages
 
-[Laravel v12](https://github.com/laravel/laravel)  
-[Filament v4](https://github.com/filamentphp/filament)
+[Laravel v13](https://github.com/laravel/laravel)  
+[Filament v5](https://github.com/filamentphp/filament)
 
 #### Packages Installed/Pre-configured
 
